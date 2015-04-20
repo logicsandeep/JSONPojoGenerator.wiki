@@ -6,6 +6,7 @@ sudo yum install java-1.7.0-openjdk java-1.7.0-openjdk-devel
 sudo yum install wget
  cd ~
 sudo wget http://apache.claz.org/hadoop/common/hadoop-2.6.0/hadoop-2.6.0.tar.gz
+
  tar xzf hadoop-2.6.0.tar.gz
  mv hadoop-2.6.0 hadoop
 
@@ -21,8 +22,9 @@ export HADOOP_COMMON_LIB_NATIVE_DIR=$HADOOP_HOME/lib/native
 export PATH=$PATH:$HADOOP_HOME/sbin:$HADOOP_HOME/bin
 
 source ~/.bashrc
+
 Edit  $HADOOP_HOME/etc/hadoop/hadoop-env.sh
-export JAVA_HOME=/opt/jdk1.8.0_31/
+export JAVA_HOME=/usr/lib/jvm/jre-1.7.0-openjdk.x86_64
 
 cd $HADOOP_HOME/etc/hadoop
 Edit core-site.xml
