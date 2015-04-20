@@ -24,7 +24,7 @@ export PATH=$PATH:$HADOOP_HOME/sbin:$HADOOP_HOME/bin
 source ~/.bashrc
 
 Edit  $HADOOP_HOME/etc/hadoop/hadoop-env.sh
-export JAVA_HOME=/usr/lib/jvm/jre-1.7.0-openjdk.x86_64
+export JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk
 
 cd $HADOOP_HOME/etc/hadoop
 Edit core-site.xml
