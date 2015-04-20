@@ -74,3 +74,38 @@ hdfs namenode -format
 start-dfs.sh
  start-yarn.sh
 
+## HBASE site.xml
+
+
+	<property>
+           <name>hbase.rootdir</name>
+           <value>hdfs://localhost:9000/hbase</value>
+       </property>
+       <property>
+   <name>hbase.cluster.distributed</name>
+          <value>true</value>
+       </property>
+       <property>
+           <name>hbase.zookeeper.quorum</name>
+           <value>localhost</value>
+       </property>
+      <property>
+           <name>dfs.replication</name>
+           <value>1</value>
+      </property>
+      <property>
+           <name>hbase.zookeeper.property.clientPort</name>
+           <value>2181</value>
+      </property>
+      <property>
+           <name>hbase.zookeeper.property.dataDir</name>
+           <value>/home/ec2-user/hbase/zookeeper</value>
+       </property>
+
+
+
+
+Important links:
+
+[Hadoop Installation](http://tecadmin.net/setup-hadoop-2-4-single-node-cluster-on-linux/)
+[Hadoop with Hbase](http://www.tutorialspoint.com/hbase/hbase_installation.htm)
