@@ -109,3 +109,4 @@ Important links:
 
 [Hadoop Installation](http://tecadmin.net/setup-hadoop-2-4-single-node-cluster-on-linux/)
 [Hadoop with Hbase](http://www.tutorialspoint.com/hbase/hbase_installation.htm)
+[HBASE Thrift API ](https://github.com/ddraj/hbase-trunk-mttr)
